@@ -1,5 +1,7 @@
 # Front-end Style Guide
 
+s
+
 ## Layout
 
 The designs were created to the following widths:
